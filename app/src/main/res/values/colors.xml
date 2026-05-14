@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Colors -->
+    <color name="bg_dark">#0F0F0F</color>
+    <color name="card_surface">#1E1E1E</color>
+    <color name="primary_green">#14532D</color>
+    <color name="accent_yellow">#FFD600</color>
+
+    <!-- Text Colors -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_secondary">#9CA3AF</color>
+
+    <!-- Status Colors -->
+    <color name="live_red">#EF4444</color>
+    <color name="score_red">#B91C1C</color>
+    <color name="orange_timer">#F97316</color>
+    <color name="divider">#262626</color>
+
+    <!-- Input Colors -->
+    <color name="input_bg">#171717</color>
+    <color name="input_border">#262626</color>
+
+    <!-- Glow Effects (Alpha 30%) -->
+    <color name="yellow_glow">#4DFFD600</color>
+    <color name="live_glow">#4DEF4444</color>
+    <color name="green_glow">#4D14532D</color>
+</resources>
